@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Crystal Prompter - Professional teleprompter solution for news reporters, content creators, and public speakers." />
+  <meta name="keywords" content="teleprompter, news reporter, mirror screen, content creator, prompter software" />
+  <meta property="og:title" content="Crystal Prompter - Professional Teleprompter" />
+  <meta property="og:description" content="Deliver confident presentations with Crystal Prompter's professional teleprompter technology." />
+  <title>Crystal Prompter - Professional Teleprompter</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💎</text></svg>" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════ NAVBAR ═══════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-left-group">
+        <a href="#home" class="nav-logo" aria-label="Go to Home">
+          <img
+            class="logo-image"
+            src="https://static.wixstatic.com/media/d0630a_9680d5ad465147a4bd244f7b9d0acc44~mv2.png/v1/crop/x_63,y_399,w_937,h_221/fill/w_390,h_100,fp_0.50_0.50,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/CP_edited.png"
+            alt="Crystal Prompter logo"
+            loading="eager"
+            decoding="async"
+          />
+        </a>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#products" class="nav-link">Products</a></li>
+        <li><a href="#media" class="nav-link">Demo</a></li>
+        <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+        <li><a href="#pricing" class="nav-link">Pricing</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button type="button" class="btn btn-outline lang-toggle notranslate" id="languageToggle" aria-label="Switch website text to English" title="Switch website text to English">
+          <span class="lang-toggle-icon lang-icon-global" aria-hidden="true">🌐</span>
+          <span class="lang-toggle-icon lang-icon-korea hidden" aria-hidden="true">🇰🇷</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  <button type="button" class="theme-toggle theme-toggle-float" id="themeToggle" aria-label="Switch to inverted theme" title="Switch to inverted theme">
+    <svg class="theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="8.5" cy="8.5" r="5.8" fill="#ffca34"></circle>
+      <circle cx="6.8" cy="14.5" r="2.8" fill="#73bff0"></circle>
+      <circle cx="10.8" cy="14.3" r="3.5" fill="#9dd9ff"></circle>
+      <circle cx="14.2" cy="14.6" r="2.6" fill="#73bff0"></circle>
+      <rect x="5" y="14.2" width="12.2" height="2.8" rx="1.4" fill="#9dd9ff"></rect>
+    </svg>
+    <svg class="theme-icon-moon hidden" viewBox="0 0 24 24" aria-hidden="true">
+      <rect x="1.5" y="1.5" width="21" height="21" rx="10.5" fill="#3b3951"></rect>
+      <circle cx="18" cy="9" r="5.4" fill="#eef0f2"></circle>
+      <circle cx="16.5" cy="7.4" r="1.2" fill="#cfd2d6"></circle>
+      <circle cx="18.8" cy="10.8" r="1.4" fill="#d8dbde"></circle>
+      <circle cx="15.9" cy="11.6" r="0.9" fill="#d8dbde"></circle>
+      <circle cx="6.5" cy="6.3" r="0.55" fill="#f8fafc"></circle>
+      <circle cx="9.1" cy="5.2" r="0.35" fill="#f8fafc"></circle>
+      <circle cx="8.1" cy="9.7" r="0.5" fill="#f8fafc"></circle>
+      <circle cx="5.3" cy="11.6" r="0.45" fill="#f8fafc"></circle>
+      <circle cx="10.2" cy="13.5" r="0.4" fill="#f8fafc"></circle>
+      <circle cx="12.1" cy="6.9" r="0.45" fill="#f8fafc"></circle>
+    </svg>
+  </button>
+
+  <!-- ═══════════════════════════════ HERO ═════════════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="crystal crystal-1"></div>
+      <div class="crystal crystal-2"></div>
+      <div class="crystal crystal-3"></div>
+      <div class="particles" id="particles"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        <span>Professional Teleprompter Solution</span>
+      </div>
+      <h1 class="hero-title">
+        Now is your moment<br><br>
+        Speak up and share your story<br>
+        with the world
+      </h1>
+      <p class="hero-subtitle">
+        Professional teleprompter software trusted by news reporters, content creators, and public speakers worldwide. Mirror screen technology for seamless, natural delivery.
+      </p>
+      <div class="hero-cta">
+        <a href="#pricing" class="btn btn-primary btn-lg">
+          <i class="fas fa-rocket"></i> Order Now
+        </a>
+        <a href="#media" class="btn btn-ghost btn-lg">
+          <i class="fas fa-play-circle"></i> Watch Demo
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num">50K+</span>
+          <span class="stat-label">Users</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">4.9★</span>
+          <span class="stat-label">Rating</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">99.9%</span>
+          <span class="stat-label">Uptime</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="device-mockup device-photo-mockup">
+        <img
+          src="images/device-mockup-custom.png"
+          alt="Crystal Prompter device mockup"
+          class="device-photo"
+          loading="lazy"
+          onerror="this.style.display='none';this.parentElement.classList.add('photo-missing');"
+        />
+        <div class="device-photo-placeholder">Add your image here: <code>public/images/device-mockup-custom.png</code></div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════ TRUSTED BRANDS ═════════════════════════ -->
+  <section class="trusted">
+    <div class="container">
+      <p class="trusted-label">Trusted by professionals worldwide</p>
+      <div class="trusted-logos">
+        <div class="trust-item"><i class="fas fa-broadcast-tower"></i> NewsFirst TV</div>
+        <div class="trust-item"><i class="fab fa-youtube"></i> Creator Hub</div>
+        <div class="trust-item"><i class="fas fa-building"></i> Corp Media</div>
+        <div class="trust-item"><i class="fas fa-film"></i> Studio Pro</div>
+        <div class="trust-item"><i class="fas fa-microphone"></i> PodcastNet</div>
+        <div class="trust-item"><i class="fas fa-university"></i> EduCast</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════ PRODUCTS ══════════════════════════════ -->
+  <section class="features" id="products">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Available Product Lines</span>
+        <h2 class="section-title">Find the Right <span class="gradient-text">Product</span> for Your Setup</h2>
+        <p class="section-subtitle">From portable tablet teleprompters to large studio displays, explore our complete model lineup.</p>
+      </div>
+      <div class="features-grid">
+        <div
+          class="feature-card feature-card--interactive"
+          data-aos="fade-up"
+          data-product-modal-target="tab12"
+          role="button"
+          tabindex="0"
+          aria-haspopup="dialog"
+          aria-controls="tab12ProductModal"
+          aria-label="View Tab 12 specs, details, demo, and installation"
+        >
+          <div class="feature-icon">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <h3>🔹 Portable / Tablet & Small Models</h3>
+          <p>Tab 12 – portable teleprompter for iPad/tablet</p>
+          <span class="feature-card-hint">Click to view Tab 12 full details</span>
+        </div>
+        <div class="feature-card featured" data-aos="fade-up" data-aos-delay="100">
+          <div class="feature-badge">Most Popular</div>
+          <div class="feature-icon">
+            <i class="fas fa-layer-group"></i>
+          </div>
+          <h3>POP Series</h3>
+          <p>POP 24, POP 27, POP 32 — models in the POP series</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="feature-icon">
+            <i class="fas fa-sliders-h"></i>
+          </div>
+          <h3>Cue Series</h3>
+          <p>Cue 24, Cue 27, Cue 32 — popular teleprompter models</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="feature-icon">
+            <i class="fas fa-tv"></i>
+          </div>
+          <h3>Small/Medium and Large Displays</h3>
+          <p>Cubic 15, Clone 16, Spot 18, Cubic 19, Wide 22, Folder 22N<br>Wide 24, Wide 27, Wide 32<br>Ultra 43, Ultra 55 — very large teleprompter systems</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="feature-icon">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <h3>Lesson and Educational Series</h3>
+          <p>LessonQ 24, LessonQ 27, LessonQ 32, LessonQ 43 … series focused on lessons/training scenarios</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="500">
+          <div class="feature-icon">
+            <i class="fas fa-gem"></i>
+          </div>
+          <h3>PTZ Series / Other Accessories / Products</h3>
+          <p>PTZ 24, PTZ 27, PTZ 32<br><br>Rotunda 15, Adamas series (19, 22, 24), The Great series (22, 24), Floor 43<br><br>Crystal EP 30K / 40K / 50K / 60K / 80K — other product lines likely related to studio or pedestal equipment</p>
+        </div>
+      </div>
+      <div class="product-specs-cta">
+        <a href="#products">Click to View Full Specs:</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════ MEDIA / DEMO ═══════════════════════════ -->
+  <section class="media-section" id="media">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">See It In Action</span>
+        <h2 class="section-title">Professional <span class="gradient-text">Teleprompter</span> in Use</h2>
+        <p class="section-subtitle">Watch how Crystal Prompter transforms presentations for news reporters, YouTubers, and corporate speakers.</p>
+      </div>
+
+      <!-- Videos -->
+      <div class="media-tabs">
+        <button class="media-tab active" data-tab="videos">
+          <i class="fas fa-play"></i> Videos
+        </button>
+        <button class="media-tab" data-tab="photos">
+          <i class="fas fa-images"></i> Gallery
+        </button>
+      </div>
+
+      <div class="media-content" id="videosTab">
+        <div class="videos-grid">
+          <div class="video-card main-video">
+            <div class="video-wrapper">
+              <iframe
+                src="https://www.youtube.com/embed/ODVXtPljo1A?rel=0&modestbranding=1"
+                title="Professional Teleprompter Setup"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin">
+              </iframe>
+            </div>
+            <div class="video-info">
+              <span class="video-tag"><i class="fas fa-broadcast-tower"></i> News Studio Setup</span>
+              <h4>Professional News Anchor Teleprompter</h4>
+              <p>See how Crystal Prompter powers live news broadcasts with mirror screen technology.</p>
+            </div>
+          </div>
+          <div class="video-card">
+            <div class="video-wrapper">
+              <iframe
+                src="https://www.youtube.com/embed/nfWlot6h_JM?rel=0&modestbranding=1"
+                title="YouTube Creator Teleprompter"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin">
+              </iframe>
+            </div>
+            <div class="video-info">
+              <span class="video-tag"><i class="fab fa-youtube"></i> Content Creator</span>
+              <h4>YouTube Creator Setup Guide</h4>
+              <p>Learn how top YouTubers use teleprompters for polished, professional videos.</p>
+            </div>
+          </div>
+          <div class="video-card">
+            <div class="video-wrapper">
+              <iframe
+                src="https://www.youtube.com/embed/EswEfEMRuGA?rel=0&modestbranding=1"
+                title="Corporate Presentation Teleprompter"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin">
+              </iframe>
+            </div>
+            <div class="video-info">
+              <span class="video-tag"><i class="fas fa-building"></i> Corporate</span>
+              <h4>Corporate Presentation Tips</h4>
+              <p>Executive presentation techniques with teleprompter for maximum impact.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="media-content hidden" id="photosTab">
+        <div class="photos-grid">
+          <div class="photo-card large">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=800&q=80" alt="News reporter using teleprompter" loading="lazy" />
+            <div class="photo-overlay">
+              <span class="photo-tag">News Studio</span>
+              <p>Professional news anchor setup</p>
+            </div>
+          </div>
+          <div class="photo-card">
+            <img src="https://images.unsplash.com/photo-1598387181032-a3103a2db5b3?w=400&q=80" alt="Teleprompter mirror screen" loading="lazy" />
+            <div class="photo-overlay">
+              <span class="photo-tag">Mirror Screen</span>
+              <p>Professional mirror setup</p>
+            </div>
+          </div>
+          <div class="photo-card">
+            <img src="https://images.unsplash.com/photo-1585829364563-9e02c8c2b20b?w=400&q=80" alt="Content creator recording" loading="lazy" />
+            <div class="photo-overlay">
+              <span class="photo-tag">Content Creator</span>
+              <p>YouTube studio setup</p>
+            </div>
+          </div>
+          <div class="photo-card">
+            <img src="https://images.unsplash.com/photo-1606236168853-eddfc4c18e4f?w=400&q=80" alt="Mobile teleprompter" loading="lazy" />
+            <div class="photo-overlay">
+              <span class="photo-tag">Mobile Setup</span>
+              <p>On-the-go teleprompter</p>
+            </div>
+          </div>
+          <div class="photo-card">
+            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=400&q=80" alt="Corporate presentation" loading="lazy" />
+            <div class="photo-overlay">
+              <span class="photo-tag">Corporate</span>
+              <p>Executive presentation</p>
+            </div>
+          </div>
+          <div class="photo-card large-right">
+            <img src="https://images.unsplash.com/photo-1574717024652-60d8cd74b905?w=800&q=80" alt="Broadcast studio" loading="lazy" />
+            <div class="photo-overlay">
+              <span class="photo-tag">Broadcast Studio</span>
+              <p>Full studio production</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════ HOW IT WORKS ═════════════════════════════ -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Simple Steps</span>
+        <h2 class="section-title">Get Started in <span class="gradient-text">Minutes</span></h2>
+        <p class="section-subtitle">From sign-up to your first professional broadcast — it's that easy.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-number">01</div>
+          <div class="step-icon"><i class="fas fa-user-plus"></i></div>
+          <h3>Create Account</h3>
+          <p>Sign up for free and access your dashboard instantly. No credit card required.</p>
+          <div class="step-connector"></div>
+        </div>
+        <div class="step-card">
+          <div class="step-number">02</div>
+          <div class="step-icon"><i class="fas fa-file-upload"></i></div>
+          <h3>Upload Script</h3>
+          <p>Import your script from Word, PDF, or just type directly. All formats supported.</p>
+          <div class="step-connector"></div>
+        </div>
+        <div class="step-card">
+          <div class="step-number">03</div>
+          <div class="step-icon"><i class="fas fa-cog"></i></div>
+          <h3>Customize Settings</h3>
+          <p>Set your scroll speed, font size, mirror mode, and color preferences.</p>
+          <div class="step-connector"></div>
+        </div>
+        <div class="step-card">
+          <div class="step-number">04</div>
+          <div class="step-icon"><i class="fas fa-broadcast-tower"></i></div>
+          <h3>Go Live!</h3>
+          <p>Hit play and present with confidence. You're ready for your close-up!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════ PRICING ═══════════════════════════════ -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Plans & Pricing</span>
+        <h2 class="section-title">Choose Your <span class="gradient-text">Plan</span></h2>
+        <p class="section-subtitle">Start free, upgrade when you need more. All plans include a 14-day free trial.</p>
+      </div>
+      <div class="pricing-toggle">
+        <span class="toggle-label active" id="monthlyLabel">Monthly</span>
+        <label class="toggle-switch">
+          <input type="checkbox" id="billingToggle" />
+          <span class="toggle-slider"></span>
+        </label>
+        <span class="toggle-label" id="yearlyLabel">Yearly <span class="save-badge">Save 30%</span></span>
+      </div>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <div class="price-header">
+            <div class="price-icon"><i class="fas fa-star"></i></div>
+            <h3>Rental</h3>
+            <div class="price-amount">
+              <span class="price-value" data-monthly-label="Negotiable" data-yearly-label="Negotiable">Negotiable</span>
+            </div>
+            <p>Perfect for getting started</p>
+          </div>
+          <ul class="price-features">
+            <li><i class="fas fa-check"></i> 1 Device</li>
+            <li><i class="fas fa-check"></i> 5 Scripts</li>
+            <li><i class="fas fa-check"></i> Basic Speed Control</li>
+            <li><i class="fas fa-check"></i> Mobile & Desktop</li>
+            <li class="disabled"><i class="fas fa-times"></i> Mirror Mode</li>
+            <li class="disabled"><i class="fas fa-times"></i> Cloud Sync</li>
+            <li class="disabled"><i class="fas fa-times"></i> Remote Control</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline btn-full">Get Started Free</a>
+        </div>
+
+        <div class="price-card featured">
+          <div class="popular-badge">Most Popular</div>
+          <div class="price-header">
+            <div class="price-icon"><i class="fas fa-rocket"></i></div>
+            <h3>Pro</h3>
+            <div class="price-amount">
+              <span class="price-currency">$</span>
+              <span class="price-value" data-monthly="9.99" data-yearly="6.99">9.99</span>
+              <span class="price-period">/mo</span>
+            </div>
+            <p>For serious content creators</p>
+          </div>
+          <ul class="price-features">
+            <li><i class="fas fa-check"></i> 3 Devices</li>
+            <li><i class="fas fa-check"></i> Unlimited Scripts</li>
+            <li><i class="fas fa-check"></i> Advanced Speed Control</li>
+            <li><i class="fas fa-check"></i> Mobile & Desktop</li>
+            <li><i class="fas fa-check"></i> Mirror Mode</li>
+            <li><i class="fas fa-check"></i> Cloud Sync</li>
+            <li><i class="fas fa-check"></i> Remote Control</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary btn-full">Start Free Trial</a>
+        </div>
+
+        <div class="price-card">
+          <div class="price-header">
+            <div class="price-icon"><i class="fas fa-building"></i></div>
+            <h3>Enterprise</h3>
+            <div class="price-amount">
+              <span class="price-currency">$</span>
+              <span class="price-value" data-monthly="29.99" data-yearly="20.99">29.99</span>
+              <span class="price-period">/mo</span>
+            </div>
+            <p>For teams and studios</p>
+          </div>
+          <ul class="price-features">
+            <li><i class="fas fa-check"></i> Unlimited Devices</li>
+            <li><i class="fas fa-check"></i> Unlimited Scripts</li>
+            <li><i class="fas fa-check"></i> All Pro Features</li>
+            <li><i class="fas fa-check"></i> Team Collaboration</li>
+            <li><i class="fas fa-check"></i> API Access</li>
+            <li><i class="fas fa-check"></i> Priority Support</li>
+            <li><i class="fas fa-check"></i> Custom Branding</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline btn-full">Contact Sales</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ TESTIMONIALS ══════════════════════════════ -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What They Say</span>
+        <h2 class="section-title">Loved by <span class="gradient-text">Professionals</span></h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Crystal Prompter changed how I do live news. The mirror mode is incredibly accurate and the scroll control is buttery smooth. My anchors love it!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg, #667eea, #764ba2)">MR</div>
+            <div>
+              <strong>Maria Rodriguez</strong>
+              <span>News Director, Channel 5</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card featured">
+          <div class="stars">★★★★★</div>
+          <p>"As a YouTuber with 2M+ subscribers, looking natural on camera is everything. Crystal Prompter lets me do that without sacrificing quality. Game changer!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg, #f093fb, #f5576c)">JK</div>
+            <div>
+              <strong>Jake Kim</strong>
+              <span>YouTuber & Content Creator</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"We use Crystal Prompter for all executive presentations. The enterprise plan pays for itself after the first conference. Highly recommended for teams."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg, #4facfe, #00f2fe)">SC</div>
+            <div>
+              <strong>Sarah Chen</strong>
+              <span>VP Communications, TechCorp</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════ CONTACT ════════════════════════════════ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Let's <span class="gradient-text">Talk</span></h2>
+          <p>Have questions? We'd love to hear from you. Send us a message and we'll respond within 24 hours.</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div class="contact-meta">
+                <strong>Email Us</strong>
+                <div class="email-platform-picker" id="emailPlatformPicker">
+                  <button
+                    type="button"
+                    class="email-value-btn"
+                    id="emailPickerToggle"
+                    aria-haspopup="dialog"
+                    aria-expanded="false"
+                    aria-controls="emailPlatformModal"
+                  >
+                    sales@crystalprompter.co.kr
+                    <i class="fas fa-chevron-down"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <strong>Call Us</strong>
+                <span>(+82) 32-576-0277</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-clock"></i></div>
+              <div>
+                <strong>Support Hours</strong>
+                <span>24/7 Chat · Mon-Fri Phone</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <strong>Location</strong>
+                <span>Head Office &amp; Factory: Incheon, Korea<br>Showroom: Incheon, Korea</span>
+              </div>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="https://www.facebook.com/crystalprompter/" class="social-link" data-popup-url="https://www.facebook.com/crystalprompter/" target="_blank" rel="noopener noreferrer" aria-label="Open Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.instagram.com/crystalprompter_/" class="social-link" data-popup-url="https://www.instagram.com/crystalprompter_/" target="_blank" rel="noopener noreferrer" aria-label="Open Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.youtube.com" class="social-link" data-popup-url="https://www.youtube.com" target="_blank" rel="noopener noreferrer" aria-label="Open YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="https://www.tiktok.com/@crystal_prompter" class="social-link" data-popup-url="https://www.tiktok.com/@crystal_prompter" target="_blank" rel="noopener noreferrer" aria-label="Open TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="contact-form-wrapper">
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactName">Full Name</label>
+                <input type="text" id="contactName" name="name" placeholder="John Doe" required />
+              </div>
+              <div class="form-group">
+                <label for="contactEmail">Email Address</label>
+                <input type="email" id="contactEmail" name="email" placeholder="john@example.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contactSubject">Subject</label>
+              <input type="text" id="contactSubject" name="subject" placeholder="How can we help?" />
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" name="message" rows="5" placeholder="Tell us more..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submitContactBtn">
+              <span class="btn-text"><i class="fas fa-paper-plane"></i> Send Message</span>
+              <span class="btn-loading hidden"><i class="fas fa-spinner fa-spin"></i> Sending...</span>
+            </button>
+            <div class="form-alert hidden" id="contactAlert"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════ NEWSLETTER ═══════════════════════════════ -->
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-box">
+        <div class="newsletter-icon"><i class="fas fa-envelope-open-text"></i></div>
+        <h2>Stay in the Loop</h2>
+        <p>Get the latest tips, updates, and teleprompter tricks delivered to your inbox.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" id="newsletterEmail" placeholder="Enter your email address" required />
+          <button type="submit" class="btn btn-primary">
+            <i class="fas fa-paper-plane"></i> Subscribe
+          </button>
+        </form>
+        <div class="newsletter-alert hidden" id="newsletterAlert"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FOOTER ═══════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo" aria-label="Go to Home">
+            <img
+              class="logo-image"
+              src="https://static.wixstatic.com/media/d0630a_9680d5ad465147a4bd244f7b9d0acc44~mv2.png/v1/crop/x_63,y_399,w_937,h_221/fill/w_390,h_100,fp_0.50_0.50,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/CP_edited.png"
+              alt="Crystal Prompter logo"
+              loading="lazy"
+              decoding="async"
+            />
+          </a>
+          <p>Professional teleprompter solutions for the modern presenter. Trusted by broadcasters, creators, and speakers worldwide.</p>
+          <div class="social-links">
+            <a href="https://www.facebook.com/crystalprompter/" class="social-link" data-popup-url="https://www.facebook.com/crystalprompter/" target="_blank" rel="noopener noreferrer" aria-label="Open Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.instagram.com/crystalprompter_/" class="social-link" data-popup-url="https://www.instagram.com/crystalprompter_/" target="_blank" rel="noopener noreferrer" aria-label="Open Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.youtube.com" class="social-link" data-popup-url="https://www.youtube.com" target="_blank" rel="noopener noreferrer" aria-label="Open YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="https://www.tiktok.com/@crystal_prompter" class="social-link" data-popup-url="https://www.tiktok.com/@crystal_prompter" target="_blank" rel="noopener noreferrer" aria-label="Open TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#media">Demo</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#contact">Help Center</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+            <li><a href="#contact">Live Chat</a></li>
+            <li><a href="#contact">Documentation</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Crystal Prompter. All rights reserved.</p>
+        <p>Made with <span style="color: #f5576c;">❤️</span> for professional presenters</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══════════════════════ CHATBOT WIDGET ════════════════════════════ -->
+  <div class="chatbot-container" id="chatbotContainer">
+    <!-- Toggle Button -->
+    <button class="chatbot-toggle" id="chatbotToggle" aria-label="Open chat support">
+      <div class="toggle-icon open-icon">
+        <i class="fas fa-comments"></i>
+        <span class="chat-notification" id="chatNotification">1</span>
+      </div>
+      <div class="toggle-icon close-icon hidden">
+        <i class="fas fa-times"></i>
+      </div>
+    </button>
+
+    <!-- Chat Window -->
+    <div class="chatbot-window" id="chatbotWindow">
+      <!-- Header -->
+      <div class="chatbot-header">
+        <div class="chatbot-agent">
+          <div class="agent-avatar">
+            <i class="fas fa-robot"></i>
+            <span class="agent-status"></span>
+          </div>
+          <div class="agent-info">
+            <strong>Crystal Support</strong>
+            <span class="agent-status-text"><span class="online-dot"></span> Online · Replies instantly</span>
+          </div>
+        </div>
+        <button class="chatbot-close" id="chatbotClose" aria-label="Close chat">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+
+      <!-- Messages Area -->
+      <div class="chatbot-messages" id="chatbotMessages">
+        <div class="chat-date-divider">
+          <span>Today</span>
+        </div>
+        <!-- Messages will be injected here -->
+      </div>
+
+      <!-- Quick Replies -->
+      <div class="quick-replies" id="quickReplies">
+        <button class="quick-reply" data-message="What products do you offer?">Products</button>
+        <button class="quick-reply" data-message="How much do your teleprompters cost?">Pricing</button>
+        <button class="quick-reply" data-action="open-payment-portal" data-payment-url="https://www.crystalprompter.co.kr">Payments</button>
+        <button class="quick-reply" data-message="contacts">Contact</button>
+      </div>
+
+      <!-- Input -->
+      <div class="chatbot-input-area">
+        <div class="chat-input-row">
+          <input
+            type="text"
+            class="chatbot-input"
+            id="chatbotInput"
+            placeholder="Type your message..."
+            autocomplete="off"
+            maxlength="1000"
+          />
+          <button class="chatbot-send" id="chatbotSend" aria-label="Send message">
+            <i class="fas fa-paper-plane"></i>
+          </button>
+        </div>
+        <div class="chat-footer-text">
+          <i class="fas fa-shield-alt"></i> Powered by Crystal Prompter AI
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Chat Overlay -->
+  <div class="mobile-chat-overlay" id="mobileChatOverlay">
+    <div class="mobile-chat-header">
+      <div class="chatbot-agent">
+        <div class="agent-avatar">
+          <i class="fas fa-robot"></i>
+          <span class="agent-status"></span>
+        </div>
+        <div class="agent-info">
+          <strong>Crystal Support</strong>
+          <span class="agent-status-text"><span class="online-dot"></span> Online · Replies instantly</span>
+        </div>
+      </div>
+      <button class="chatbot-close" id="mobileChatClose" aria-label="Close chat">
+        <i class="fas fa-arrow-down"></i>
+      </button>
+    </div>
+    <div class="chatbot-messages" id="mobileChatMessages">
+      <div class="chat-date-divider"><span>Today</span></div>
+    </div>
+    <div class="quick-replies" id="mobileQuickReplies">
+      <button class="quick-reply" data-message="What products do you offer?">Products</button>
+      <button class="quick-reply" data-message="How much do your teleprompters cost?">Pricing</button>
+      <button class="quick-reply" data-action="open-payment-portal" data-payment-url="https://www.crystalprompter.co.kr">Payments</button>
+      <button class="quick-reply" data-message="contacts">Contact</button>
+    </div>
+    <div class="chatbot-input-area">
+      <div class="chat-input-row">
+        <input type="text" class="chatbot-input" id="mobileChatInput" placeholder="Type your message..." autocomplete="off" maxlength="1000" />
+        <button class="chatbot-send" id="mobileChatSend" aria-label="Send">
+          <i class="fas fa-paper-plane"></i>
+        </button>
+      </div>
+      <div class="chat-footer-text">
+        <i class="fas fa-shield-alt"></i> Powered by Crystal Prompter AI
+      </div>
+    </div>
+  </div>
+
+  <div class="product-modal hidden" id="tab12ProductModal" aria-hidden="true" data-product-modal="tab12">
+    <div class="product-modal-backdrop" data-close-product-modal="true"></div>
+    <div class="product-modal-panel" role="dialog" aria-modal="true" aria-labelledby="tab12ProductTitle">
+      <div class="product-modal-header">
+        <div class="product-modal-title-wrap">
+          <h3 id="tab12ProductTitle">Tab 12</h3>
+          <p>Portable / Tablet & Small Models</p>
+        </div>
+        <button type="button" class="product-modal-close" aria-label="Close Tab 12 details">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="product-modal-content">
+        <section class="product-modal-section">
+          <h4>Specifications</h4>
+          <div class="product-specs-table-wrap">
+            <table class="product-specs-table" aria-label="Tab 12 specifications">
+              <thead>
+                <tr>
+                  <th>ITEM</th>
+                  <th>DATA</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>Overall Structure</td><td>Folding Type (adjustable angle)</td></tr>
+                <tr><td>Attachable Tablet</td><td>Max 13.1 - inch Tablet</td></tr>
+                <tr><td>Prompter Glass</td><td>Ultra-low iron / Tempered glass / Special coating / 2mm</td></tr>
+                <tr><td>Camera Plate.</td><td>3-level Height Adjustment</td></tr>
+                <tr><td>Camera Quick Shoe</td><td>Standard Mount</td></tr>
+                <tr><td>Body Plate</td><td>1 / 4&quot;, 3 / 8&quot; tap hole can be connected to various tripods</td></tr>
+                <tr><td>Body &amp; Hood</td><td>Aluminum 2.5 mm (standard)</td></tr>
+                <tr><td>Body &amp; Hood Surface Treatment</td><td>Black, Matte, SAnding, Anodizing Insolation Treatment</td></tr>
+                <tr><td>Lens Cover Cloth.</td><td>Special Anti-reflective fiber material</td></tr>
+                <tr><td>Body Lens Hole Size.</td><td>Width 270 mm x Height 235 mm</td></tr>
+                <tr><td>Wireless Speed Control Remote.</td><td>SW Play &amp; Stop, speed control, within 10 m range</td></tr>
+                <tr><td>Wireless Remote Dongle</td><td>Tablet C-type USB Dongle</td></tr>
+                <tr><td>Base Size</td><td>W 275 mm x D 235 mm</td></tr>
+                <tr><td>Product Folding Size</td><td>W 365 mm x D 410 mm x H 200 mm</td></tr>
+                <tr><td>Product Body Size</td><td>W 365 mm x D 300 mm x H 325 mm (excluding plate)</td></tr>
+                <tr><td>Product Overall Size</td><td>W 365 x D 485 mm x H 325 mm</td></tr>
+                <tr><td>Product Overall Weight</td><td>5.02 kg</td></tr>
+                <tr><td>Hard Case</td><td>Wooden &amp; Pastic combination (optional purchase)</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="product-modal-section">
+          <h4>Details</h4>
+          <p>
+            Tab 12 is a compact and foldable teleprompter designed for easy on-location use, compatible with any iPad or tablet.
+            Its lightweight, portable design allows quick setup and effortless operation, making it ideal for filming anywhere.
+          </p>
+          <div class="product-detail-slider" data-autoplay="true" aria-live="polite">
+            <article class="product-detail-slide is-active">
+              <h5>Specially Designed for 12.9-inch iPAds</h5>
+              <ul class="product-detail-points">
+                <li>You can use the iPad or Tablet you already have at home or in the office.</li>
+                <li>Since it utilizes your existing device, it's a cost-efficient solution.</li>
+              </ul>
+            </article>
+            <article class="product-detail-slide">
+              <h5>No Power Required</h5>
+              <ul class="product-detail-points">
+                <li>Because it operates using a tablet, there's no need for external power connections.</li>
+                <li>It can be used immediately in any outdoor location without worrying about power lines.</li>
+                <li>Always convenient to use outdoors anytime, anywhere.</li>
+              </ul>
+            </article>
+            <article class="product-detail-slide">
+              <h5>Easy Portability</h5>
+              <ul class="product-detail-points">
+                <li>The foldable design allows for compact storage and effortless transport.</li>
+                <li>Optional carrying cases make it even more convenient and portable for field use.</li>
+              </ul>
+            </article>
+            <article class="product-detail-slide">
+              <h5>Sturdy and Durable Construction</h5>
+              <ul class="product-detail-points">
+                <li>Since it's made for frequent transport and field use, durability is crucial.</li>
+                <li>The Tab 12 is crafted from lightweight yet strong aluminum.</li>
+                <li>The risk of damage during assembly or transport is minimal.</li>
+                <li>The use of special reinforced glass further reduces the possibility of breakage.</li>
+              </ul>
+            </article>
+            <article class="product-detail-slide">
+              <h5>No Assembly Required</h5>
+              <ul class="product-detail-points">
+                <li>Built as a single-body structure, it require no complicated assembly.</li>
+                <li>Even non-professionals can mount it on a tripod and be ready to shoot in under 3 minutes.</li>
+                <li>Quick and easy setup makes it ideal for on-site interviews and field recordings.</li>
+              </ul>
+            </article>
+            <article class="product-detail-slide">
+              <h5>Versatile Application</h5>
+              <ul class="product-detail-points">
+                <li>Although designed primarily for field interviews, it's also perfect for YouTube shoots, presentations, and online lectures.</li>
+                <li>A versatile teleprompter that adapts to a wide range of content creation environments.</li>
+                <li>With this single product, you can handle all types of shooting situations.</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="product-modal-section">
+          <h4>Key Attractions</h4>
+          <div class="product-key-attractions-grid">
+            <article class="product-key-attraction-card">
+              <p>Looking for a portable teleprompter that&rsquo;s easy to use for YouTube filming?</p>
+              <img
+                src="https://static.wixstatic.com/media/d0630a_3329875589474f218791156de0b025e4~mv2.jpg/v1/fill/w_446,h_309,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Tab%2012_17.jpg"
+                alt="Portable teleprompter setup for YouTube filming"
+                loading="lazy"
+                decoding="async"
+                referrerpolicy="strict-origin-when-cross-origin"
+              />
+            </article>
+            <article class="product-key-attraction-card">
+              <p>Want to save money while owning a professional-grade teleprompter?</p>
+              <img
+                src="https://static.wixstatic.com/media/6e449d_9c1025ac24144deb86797c83c13d8c55~mv2.jpg/v1/fill/w_446,h_309,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Tab%2012_1_edited.jpg"
+                alt="Cost-efficient professional-grade teleprompter setup"
+                loading="lazy"
+                decoding="async"
+                referrerpolicy="strict-origin-when-cross-origin"
+              />
+            </article>
+            <article class="product-key-attraction-card">
+              <p>Need a lightweight and easy-to-assemble camera accessory for YouTube filming?</p>
+              <img
+                src="https://static.wixstatic.com/media/d0630a_03eb01b8e9e04de08bfe0add1f89a3e3~mv2.jpg/v1/fill/w_446,h_309,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Tab%2012_10.jpg"
+                alt="Lightweight and easy-to-assemble camera accessory"
+                loading="lazy"
+                decoding="async"
+                referrerpolicy="strict-origin-when-cross-origin"
+              />
+            </article>
+          </div>
+        </section>
+
+        <section class="product-modal-section">
+          <h4>Demo</h4>
+          <div class="product-modal-video">
+            <iframe
+              src="https://www.youtube.com/embed/ODVXtPljo1A?rel=0&modestbranding=1"
+              title="Tab 12 Demo"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+            ></iframe>
+          </div>
+        </section>
+
+        <section class="product-modal-section">
+          <h4>Components and Parts</h4>
+          <p>Sturdy, Stable, and Optimized Structure for Maximum Efficiency</p>
+          <div class="product-components-grid">
+            <article class="product-component-card">
+              <img
+                src="https://static.wixstatic.com/media/d0630a_ccdb9fc7a6d44602b97904d1292adf5a~mv2.jpeg/v1/fit/w_1164,h_735,q_90,enc_avif,quality_auto/d0630a_ccdb9fc7a6d44602b97904d1292adf5a~mv2.jpeg"
+                alt="Angle Bar component"
+                loading="lazy"
+                decoding="async"
+                referrerpolicy="strict-origin-when-cross-origin"
+              />
+              <p>Angle Bar</p>
+            </article>
+            <article class="product-component-card">
+              <img
+                src="https://static.wixstatic.com/media/d0630a_262fd860d58a4810a94f04f24702dd5e~mv2.png/v1/fit/w_1164,h_735,q_90,enc_avif,quality_auto/d0630a_262fd860d58a4810a94f04f24702dd5e~mv2.png"
+                alt="Base Plate component"
+                loading="lazy"
+                decoding="async"
+                referrerpolicy="strict-origin-when-cross-origin"
+              />
+              <p>Base Plate</p>
+            </article>
+            <article class="product-component-card">
+              <img
+                src="https://static.wixstatic.com/media/d0630a_ac1704efc3ae41cfb9a9df54adeea614~mv2.png/v1/fit/w_1164,h_735,q_90,enc_avif,quality_auto/d0630a_ac1704efc3ae41cfb9a9df54adeea614~mv2.png"
+                alt="Glass Hood component"
+                loading="lazy"
+                decoding="async"
+                referrerpolicy="strict-origin-when-cross-origin"
+              />
+              <p>Glass Hood</p>
+            </article>
+            <article class="product-component-card">
+              <img
+                src="https://static.wixstatic.com/media/d0630a_5d4268d8c3154bf4b8482198419590a7~mv2.png/v1/fit/w_1164,h_735,q_90,enc_avif,quality_auto/d0630a_5d4268d8c3154bf4b8482198419590a7~mv2.png"
+                alt="Lens Cover component"
+                loading="lazy"
+                decoding="async"
+                referrerpolicy="strict-origin-when-cross-origin"
+              />
+              <p>Lens Cover</p>
+            </article>
+            <article class="product-component-card">
+              <img
+                src="https://static.wixstatic.com/media/d0630a_417b3d47fa704217a9336a0fef729cf7~mv2.png/v1/fit/w_1164,h_735,q_90,enc_avif,quality_auto/d0630a_417b3d47fa704217a9336a0fef729cf7~mv2.png"
+                alt="Plate component"
+                loading="lazy"
+                decoding="async"
+                referrerpolicy="strict-origin-when-cross-origin"
+              />
+              <p>Plate</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="product-modal-section">
+          <h4>Installation</h4>
+          <ol>
+            <li>Mount the tablet holder and teleprompter hood.</li>
+            <li>Install the beamsplitter glass and tighten frame locks.</li>
+            <li>Attach your tablet and align your camera lens.</li>
+            <li>Open your teleprompter app, mirror text if needed, then start.</li>
+          </ol>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <div class="email-platform-modal hidden" id="emailPlatformModal" aria-hidden="true">
+    <div class="email-platform-backdrop" data-close-email-modal="true"></div>
+    <div class="email-platform-panel" role="dialog" aria-modal="true" aria-labelledby="emailPlatformTitle">
+      <button type="button" class="email-platform-close" id="emailPlatformClose" aria-label="Close email platform picker">
+        <i class="fas fa-times"></i>
+      </button>
+      <h3 id="emailPlatformTitle">Choose Email Platform</h3>
+      <p>Send email to <strong>sales@crystalprompter.co.kr</strong></p>
+      <div class="email-platform-grid">
+        <a class="email-platform-card" href="mailto:sales@crystalprompter.co.kr">
+          <span class="platform-logo"><i class="fas fa-envelope"></i></span>
+          <span>Default App</span>
+        </a>
+        <a class="email-platform-card" href="https://mail.google.com/mail/?view=cm&fs=1&to=sales@crystalprompter.co.kr" target="_blank" rel="noopener noreferrer">
+          <span class="platform-logo"><i class="fab fa-google"></i></span>
+          <span>Gmail</span>
+        </a>
+        <a class="email-platform-card" href="https://outlook.live.com/mail/0/deeplink/compose?to=sales@crystalprompter.co.kr" target="_blank" rel="noopener noreferrer">
+          <span class="platform-logo"><i class="fab fa-microsoft"></i></span>
+          <span>Outlook</span>
+        </a>
+        <a class="email-platform-card" href="https://compose.mail.yahoo.com/?to=sales@crystalprompter.co.kr" target="_blank" rel="noopener noreferrer">
+          <span class="platform-logo"><i class="fab fa-yahoo"></i></span>
+          <span>Yahoo Mail</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="mobile-overlay-backdrop hidden" id="mobileOverlayBackdrop"></div>
+  <div id="google_translate_element" class="google-translate-host" aria-hidden="true"></div>
+
+  <script src="js/main.js"></script>
+  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+{
+  "items": [
+    {
+      "name": "Tab 12",
+      "aliases": ["tab12", "tablet teleprompter"],
+      "category": "Portable / Tablet & Small Models",
+      "shortDescription": "Portable teleprompter designed for tablet-based workflows.",
+      "features": ["Lightweight frame", "Fast setup", "Mirror text support"],
+      "compatibility": ["iPad", "Android tablets", "DSLR cameras", "Mirrorless cameras"],
+      "price": "Contact sales for latest pricing",
+      "url": "https://www.crystalprompter.com/"
+    },
+    {
+      "name": "POP 24",
+      "aliases": ["pop24", "pop series 24"],
+      "category": "POP Series",
+      "shortDescription": "Studio-ready POP series model with 24-inch class display.",
+      "features": ["Mirror mode", "Stable metal chassis", "Broadcast-ready visibility"],
+      "compatibility": ["DSLR cameras", "Mirrorless cameras", "Video cameras"],
+      "price": "Contact sales for latest pricing",
+      "url": "https://www.crystalprompter.com/"
+    },
+    {
+      "name": "POP 27",
+      "aliases": ["pop27"],
+      "category": "POP Series",
+      "shortDescription": "POP series teleprompter for wider script visibility.",
+      "features": ["Wide display area", "Adjustable mount", "Mirror text support"],
+      "compatibility": ["DSLR cameras", "Mirrorless cameras", "Video cameras"],
+      "price": "Contact sales for latest pricing",
+      "url": "https://www.crystalprompter.com/"
+    },
+    {
+      "name": "Cue 24",
+      "aliases": ["cue24", "cue series 24"],
+      "category": "Cue Series",
+      "shortDescription": "Cue series prompter optimized for studio scripting.",
+      "features": ["Smooth readability", "Tool-free setup", "Durable frame"],
+      "compatibility": ["Broadcast cameras", "Video cameras", "Mirrorless cameras"],
+      "price": "Contact sales for latest pricing",
+      "url": "https://www.crystalprompter.com/"
+    },
+    {
+      "name": "Wide 22",
+      "aliases": ["wide22"],
+      "category": "Small/Mid-Size Models",
+      "shortDescription": "Balanced model for medium-sized studio and office setups.",
+      "features": ["Wide panel", "Readable text at distance", "Mirror display"],
+      "compatibility": ["DSLR cameras", "Video cameras"],
+      "price": "Contact sales for latest pricing",
+      "url": "https://www.crystalprompter.com/"
+    },
+    {
+      "name": "Wide 32",
+      "aliases": ["wide32"],
+      "category": "Medium/Large Models",
+      "shortDescription": "Large-format teleprompter for high-visibility productions.",
+      "features": ["Large readable area", "Studio mounting support", "Mirror text support"],
+      "compatibility": ["Broadcast cameras", "PTZ setups", "Video cameras"],
+      "price": "Contact sales for latest pricing",
+      "url": "https://www.crystalprompter.com/"
+    },
+    {
+      "name": "PTZ 27",
+      "aliases": ["ptz27", "ptz series 27"],
+      "category": "PTZ Series",
+      "shortDescription": "PTZ-focused teleprompter model for robotic camera workflows.",
+      "features": ["PTZ camera support", "Clean studio integration", "Mirror mode"],
+      "compatibility": ["PTZ cameras", "Video switcher studios"],
+      "price": "Contact sales for latest pricing",
+      "url": "https://www.crystalprompter.com/"
+    },
+    {
+      "name": "Ultra 43",
+      "aliases": ["ultra43"],
+      "category": "Ultra / Large Displays",
+      "shortDescription": "Large teleprompter display for premium broadcast environments.",
+      "features": ["43-inch class display", "High readability", "Pro studio durability"],
+      "compatibility": ["Broadcast cameras", "Large studio rigs"],
+      "price": "Contact sales for latest pricing",
+      "url": "https://www.crystalprompter.com/"
+    },
+    {
+      "name": "LessonQ 32",
+      "aliases": ["lessonq32", "lesson 32"],
+      "category": "Lesson / Educational Series",
+      "shortDescription": "Education-focused teleprompter for lecture and training content.",
+      "features": ["Classroom friendly design", "Clear text presentation", "Easy operation"],
+      "compatibility": ["Classroom cameras", "Online teaching setups"],
+      "price": "Contact sales for latest pricing",
+      "url": "https://www.crystalprompter.com/"
+    },
+    {
+      "name": "Crystal EP 50K",
+      "aliases": ["ep50k", "crystal ep 50k"],
+      "category": "Specialized / Pedestal Equipment",
+      "shortDescription": "EP line model for specialized studio and production use.",
+      "features": ["Professional build", "Studio integration", "Reliable operation"],
+      "compatibility": ["Broadcast production environments"],
+      "price": "Contact sales for latest pricing",
+      "url": "https://www.crystalprompter.com/"
+    }
+  ]
+}
