@@ -683,115 +683,6 @@
     </div>
   </footer>
 
-  <!-- ══════════════════════ CHATBOT WIDGET ════════════════════════════ -->
-  <div class="chatbot-container" id="chatbotContainer">
-    <!-- Toggle Button -->
-    <button class="chatbot-toggle" id="chatbotToggle" aria-label="Open chat support">
-      <div class="toggle-icon open-icon">
-        <i class="fas fa-comments"></i>
-        <span class="chat-notification" id="chatNotification">1</span>
-      </div>
-      <div class="toggle-icon close-icon hidden">
-        <i class="fas fa-times"></i>
-      </div>
-    </button>
-
-    <!-- Chat Window -->
-    <div class="chatbot-window" id="chatbotWindow">
-      <!-- Header -->
-      <div class="chatbot-header">
-        <div class="chatbot-agent">
-          <div class="agent-avatar">
-            <i class="fas fa-robot"></i>
-            <span class="agent-status"></span>
-          </div>
-          <div class="agent-info">
-            <strong>Crystal Support</strong>
-            <span class="agent-status-text"><span class="online-dot"></span> Online · Replies instantly</span>
-          </div>
-        </div>
-        <button class="chatbot-close" id="chatbotClose" aria-label="Close chat">
-          <i class="fas fa-times"></i>
-        </button>
-      </div>
-
-      <!-- Messages Area -->
-      <div class="chatbot-messages" id="chatbotMessages">
-        <div class="chat-date-divider">
-          <span>Today</span>
-        </div>
-        <!-- Messages will be injected here -->
-      </div>
-
-      <!-- Quick Replies -->
-      <div class="quick-replies" id="quickReplies">
-        <button class="quick-reply" data-message="What products do you offer?">Products</button>
-        <button class="quick-reply" data-message="How much do your teleprompters cost?">Pricing</button>
-        <button class="quick-reply" data-action="open-payment-portal" data-payment-url="https://www.crystalprompter.co.kr">Payments</button>
-        <button class="quick-reply" data-message="contacts">Contact</button>
-      </div>
-
-      <!-- Input -->
-      <div class="chatbot-input-area">
-        <div class="chat-input-row">
-          <input
-            type="text"
-            class="chatbot-input"
-            id="chatbotInput"
-            placeholder="Type your message..."
-            autocomplete="off"
-            maxlength="1000"
-          />
-          <button class="chatbot-send" id="chatbotSend" aria-label="Send message">
-            <i class="fas fa-paper-plane"></i>
-          </button>
-        </div>
-        <div class="chat-footer-text">
-          <i class="fas fa-shield-alt"></i> Powered by Crystal Prompter AI
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Mobile Chat Overlay -->
-  <div class="mobile-chat-overlay" id="mobileChatOverlay">
-    <div class="mobile-chat-header">
-      <div class="chatbot-agent">
-        <div class="agent-avatar">
-          <i class="fas fa-robot"></i>
-          <span class="agent-status"></span>
-        </div>
-        <div class="agent-info">
-          <strong>Crystal Support</strong>
-          <span class="agent-status-text"><span class="online-dot"></span> Online · Replies instantly</span>
-        </div>
-      </div>
-      <button class="chatbot-close" id="mobileChatClose" aria-label="Close chat">
-        <i class="fas fa-arrow-down"></i>
-      </button>
-    </div>
-    <div class="chatbot-messages" id="mobileChatMessages">
-      <div class="chat-date-divider"><span>Today</span></div>
-    </div>
-    <div class="quick-replies" id="mobileQuickReplies">
-      <button class="quick-reply" data-message="What products do you offer?">Products</button>
-      <button class="quick-reply" data-message="How much do your teleprompters cost?">Pricing</button>
-      <button class="quick-reply" data-action="open-payment-portal" data-payment-url="https://www.crystalprompter.co.kr">Payments</button>
-      <button class="quick-reply" data-message="contacts">Contact</button>
-    </div>
-    <div class="chatbot-input-area">
-      <div class="chat-input-row">
-        <input type="text" class="chatbot-input" id="mobileChatInput" placeholder="Type your message..." autocomplete="off" maxlength="1000" />
-        <button class="chatbot-send" id="mobileChatSend" aria-label="Send">
-          <i class="fas fa-paper-plane"></i>
-        </button>
-      </div>
-      <div class="chat-footer-text">
-        <i class="fas fa-shield-alt"></i> Powered by Crystal Prompter AI
-      </div>
-    </div>
-  </div>
-
   <div class="product-modal hidden" id="tab12ProductModal" aria-hidden="true" data-product-modal="tab12">
     <div class="product-modal-backdrop" data-close-product-modal="true"></div>
     <div class="product-modal-panel" role="dialog" aria-modal="true" aria-labelledby="tab12ProductTitle">
@@ -1046,8 +937,81 @@
     </div>
   </div>
 
-  <div class="mobile-overlay-backdrop hidden" id="mobileOverlayBackdrop"></div>
   <div id="google_translate_element" class="google-translate-host" aria-hidden="true"></div>
+
+  <!-- ═══════════════ AVATAR CHATBOT WIDGET ═══════════════ -->
+  <!-- Floating trigger button -->
+  <button class="avchat-fab" id="avchatFab" aria-label="Open AI Assistant">
+    <span class="avchat-fab-icon">🤖</span>
+    <span class="avchat-fab-label">Assistant</span>
+  </button>
+
+  <!-- Full-screen overlay with iframe -->
+  <div class="avchat-overlay" id="avchatOverlay" aria-hidden="true">
+    <div class="avchat-backdrop" id="avchatBackdrop"></div>
+    <div class="avchat-panel">
+      <button class="avchat-close-btn" id="avchatClose" aria-label="Close assistant">&#x2715;</button>
+      <iframe
+        id="avchatFrame"
+        class="avchat-frame"
+        src=""
+        data-src="chatbot/index.html"
+        title="Crystal Prompter Assistant"
+        frameborder="0"
+        allow="microphone; autoplay"
+      ></iframe>
+    </div>
+  </div>
+
+  <script>
+    window.AVATAR_CHAT_CONFIG = {
+      apiUrl: "/api/chat",
+      apiKey: "",
+      timeoutMs: 20000
+    };
+  </script>
+
+  <script>
+    (function () {
+      var fab     = document.getElementById('avchatFab');
+      var overlay = document.getElementById('avchatOverlay');
+      var backdrop= document.getElementById('avchatBackdrop');
+      var closeBtn= document.getElementById('avchatClose');
+      var frame   = document.getElementById('avchatFrame');
+      var loaded  = false;
+
+      function openChat() {
+        // Lazy-load the iframe on first open
+        if (!loaded) {
+          frame.src = frame.dataset.src;
+          loaded = true;
+        }
+        overlay.classList.add('open');
+        overlay.setAttribute('aria-hidden', 'false');
+        fab.classList.add('avchat-fab--active');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeChat() {
+        if (frame && frame.contentWindow) {
+          frame.contentWindow.postMessage({ type: 'AVCHAT_STOP_AUDIO' }, window.location.origin);
+        }
+        overlay.classList.remove('open');
+        overlay.setAttribute('aria-hidden', 'true');
+        fab.classList.remove('avchat-fab--active');
+        document.body.style.overflow = '';
+      }
+
+      fab.addEventListener('click', openChat);
+      closeBtn.addEventListener('click', closeChat);
+      backdrop.addEventListener('click', closeChat);
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeChat();
+      });
+
+    })();
+  </script>
+  <!-- ════════════════════════════════════════════════════════ -->
 
   <script src="js/main.js"></script>
   <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
